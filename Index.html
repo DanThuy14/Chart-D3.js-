@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8" />
+    <title>Descriptive Statistics - 2 Charts Demo</title>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Xóa khung mặc định và padding/margin cho chart */
+        #chart, #chart svg {
+            border: none;
+            padding: 0;
+            margin: 0;
+            background: none;
+            display: block;
+        }
+
+        svg { 
+            font-size: 12px; 
+        }
+
+        /* --- Bổ sung --- */
+        /* Ẩn đường viền của tất cả các trục */
+        .domain {
+            stroke: none !important;
+        }
+    </style>
+    <style>
+      /* Căn giữa tất cả các biểu đồ (svg) */
+      .chart-container {
+        display: flex;
+        justify-content: center;  /* căn giữa ngang */
+        align-items: center;      /* căn giữa dọc */
+        margin: 20px 0;           /* khoảng cách trên dưới */
+      }
+
+      svg {
+        display: block;           /* tránh khoảng trắng dư thừa */
+        margin: auto;             /* auto margin để căn giữa */
+      }
+    </style>
+</head>
+<body>
+  <h1 class="chart-title"> Doanh số bán hàng theo Mặt hàng</h1>
+    <div id="Q1"></div>
+
+  <h1 class="chart-title">Doanh số bán hàng theo Nhóm hàng</h1>
+    <div id="Q2"></div>
+
+  <h1 class="chart-title">Doanh số bán hàng theo Tháng</h1>
+    <div id="Q3"></div>
+
+  <h1 class="chart-title">Doanh số bán hàng trung bình theo Ngày trong tuần </h1>
+    <div id="Q4"></div>
+
+  <h1 class="chart-title">Doanh số bán hàng trung bình theo Ngày trong tháng </h1>
+    <div id="Q5"></div> 
+
+  <h1 class="chart-title">Doanh số bán hàng trung bình theo Khung giờ </h1>
+    <div id="Q6"></div> 
+
+  <h1 class="chart-title">Xác suất bán hàng theo Nhóm hàng </h1>
+    <div id="Q7"></div> 
+
+  <h1 class="chart-title">Xác suất bán hàng của Nhóm hàng theo Tháng </h1>
+    <div id="Q8"></div>  
+
+  <h1 class="chart-title">Xác suất bán hàng của Mặt hàng theo Nhóm hàng </h1>
+    <div id="Q9"></div> 
+
+  <h1 class="chart-title">Xác suất bán hàng của Mặt hàng theo Nhóm hàng trong từng Tháng </h1>
+    <div id="Q10"></div> 
+
+  <h1  class="chart-title">Phân phối Lượt mua hàng </h1>
+    <div id="Q11"></div> 
+
+  <h1  class="chart-title">Phân phối mức chi trả của Khách hàng </h1>
+    <div id="Q12"></div>  
+
+  <!-- Script cho từng chart -->
+  <script src="Q1.js"></script>
+  <script src="Q2.js"></script>
+  <script src="Q3.js"></script>
+  <script src="Q4.js"></script>
+  <script src="Q5.js"></script>
+  <script src="Q6.js"></script>
+  <script src="Q7.js"></script>
+  <script src="Q8.js"></script>
+  <script src="Q9.js"></script> 
+  <script src="Q10.js"></script>
+  <script src="Q11.js"></script>
+  <script src="Q12.js"></script> 
+</body>
+</html>
